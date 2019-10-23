@@ -1,6 +1,12 @@
 ### Sign Up For Tutorials
 
-The tutorials at PyCon Canada have a limited capacity of up to 50 people. If you're interested in attending one of the PyCon Canada tutorials, **please sign-up in advance below**. You can sign up by logging into your GitHub account, which will allow you to edit the page. The "edit" button in the top right of this page, and adding your name to the lists.  If you do not have access to edit this page, please send us an email at speakers@pycon.ca Note that you must already have a ticket to [PyCon Canada 2019](https://2019.pycon.ca/) to attend.
+The tutorials at PyCon Canada have a limited capacity of up to 50 people. If you're interested in attending one of the PyCon Canada tutorials, **please sign-up in advance below**. 
+
+You can sign up by logging into your GitHub account, which will allow you to edit the page. **The "edit" button in the top right of this page**,  and add your name to the lists.  
+
+If you do not have access to edit this page, please send us an email at speakers@pycon.ca 
+
+Note: that you must already have a ticket to [PyCon Canada 2019](https://2019.pycon.ca/) to attend.
 
 We will also be using this list to send out any tutorial requirements (things that you should have installed on your laptop before arriving at the tutorial).
 
@@ -20,13 +26,13 @@ Description
 
 ### Add your name here:
 
----
+----
 
 ----
 
 ### Presenter Name: Susan Li
 
-### Date and Time: Saturday November 16 10:30 - 11:25 AM
+### Date and Time: Saturday November 16 10:30 AM - 11:25 AM
 
 ### Description: Do-it-yourself Natural Language Processing for makers
 
@@ -49,6 +55,9 @@ Susan Li walks you through deep learning methods for natural language processing
 
 Description Query better with Django ORM
 
+Django ORM is extremely powerful and is a vital part of the framework. Being simple and intuitive to use, often some of its advanced features remain unutilized, leading to inefficiencies. In this cookbook style tutorial, a selection of nontrivial query usecases will be addressed, each of which will introduce an ORM feature or two. Notable ones covered will be advanced querying techniques, database functions, performance optimization, and legacy databases. In this interactive session, participants would be encouraged to share knowledge or ask questions based on their real-life challenges related to the topic at hand. The session will end with a discussion on ORM features recently introduced in Django as well as upcoming ones.
+
+
 
 ### Software requirements:
 
@@ -58,3 +67,38 @@ Description Query better with Django ORM
 1.
 2.
 3.
+
+### Presenter Name Kyle Kotowick
+
+### Date and Time Sunday November 17 2:45 PM - 3:40 PM
+ 
+Description 
+
+A need for speed: accelerating your math with vectorization and Numpy
+
+While Python is an extremely versatile language, it isn't exactly known for its blazing performance. When developing math-intensive applications, particularly on low-power devices such as single-board computers, this can become a real issue. This talk provides an introduction to vectorization and libraries designed to support it (such as Numpy), giving you the tools you need to eliminate those pesky for loops and achieve a drastic performance boost.
+
+### Software requirements:
+
+
+### Add your name here:
+
+----
+
+----
+
+### Presenter Name 
+
+### Date and Time 
+
+Description 
+
+### Software requirements:
+
+
+### Add your name here:
+
+----
+
+----
+
