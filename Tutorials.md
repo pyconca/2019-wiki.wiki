@@ -40,7 +40,7 @@ Susan Li walks you through deep learning methods for natural language processing
 
 ### Add your name here: 
 
-1. 
+1. Marnie Landon 
 2.
 3.
 
@@ -49,13 +49,13 @@ Susan Li walks you through deep learning methods for natural language processing
 ----
 
 ----
-### Presenter Name Mafinar Khan
+### Presenter Name: Mafinar Khan
 
-### Date and Time Saturday November 16 4:00 - 4:55 PM
+### Date and Time: Saturday November 16 4:00 - 4:55 PM
 
-Description Query better with Django ORM
+Description: Query better with Django ORM
 
-Django ORM is extremely powerful and is a vital part of the framework. Being simple and intuitive to use, often some of its advanced features remain unutilized, leading to inefficiencies. In this cookbook style tutorial, a selection of nontrivial query usecases will be addressed, each of which will introduce an ORM feature or two. Notable ones covered will be advanced querying techniques, database functions, performance optimization, and legacy databases. In this interactive session, participants would be encouraged to share knowledge or ask questions based on their real-life challenges related to the topic at hand. The session will end with a discussion on ORM features recently introduced in Django as well as upcoming ones.
+Django ORM is extremely powerful and is a vital part of the framework. Being simple and intuitive to use, often some of its advanced features remain unutilized, leading to inefficiencies. In this cookbook style tutorial, a selection of nontrivial query use cases will be addressed, each of which will introduce an ORM feature or two. Notable ones covered will be advanced querying techniques, database functions, performance optimization, and legacy databases. In this interactive session, participants would be encouraged to share knowledge or ask questions based on their real-life challenges related to the topic at hand. The session will end with a discussion on ORM features recently introduced in Django as well as upcoming ones.
 
 
 
@@ -68,30 +68,15 @@ Django ORM is extremely powerful and is a vital part of the framework. Being sim
 2.
 3.
 
-### Presenter Name Kyle Kotowick
+### Presenter Name: Kyle Kotowick
 
-### Date and Time Sunday November 17 2:45 PM - 3:40 PM
+### Date and Time: Sunday November 17 2:45 PM - 3:40 PM
  
 Description 
 
 A need for speed: accelerating your math with vectorization and Numpy
 
 While Python is an extremely versatile language, it isn't exactly known for its blazing performance. When developing math-intensive applications, particularly on low-power devices such as single-board computers, this can become a real issue. This talk provides an introduction to vectorization and libraries designed to support it (such as Numpy), giving you the tools you need to eliminate those pesky for loops and achieve a drastic performance boost.
-
-### Software requirements:
-
-
-### Add your name here:
-
-----
-
-----
-
-### Presenter Name 
-
-### Date and Time 
-
-Description 
 
 ### Software requirements:
 
