@@ -42,7 +42,7 @@ Susan Li walks you through deep learning methods for natural language processing
 
 1. Marnie Landon 
 2. Deborah Harris
-3.
+3. Gurinder Ghotra
 
 
 
@@ -65,7 +65,7 @@ Django ORM is extremely powerful and is a vital part of the framework. Being sim
 ### Add your name here:
 
 1. Serge Basso
-2.
+2. Gurinder Ghotra
 3.
 
 ### Presenter Name: Kyle Kotowick
