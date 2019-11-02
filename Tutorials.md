@@ -44,7 +44,7 @@ Susan Li walks you through deep learning methods for natural language processing
 2. Deborah Harris
 3. Gurinder Ghotra
 4. Ryan Scott
-
+5. Raul Samayoa
 
 
 ----
@@ -84,7 +84,7 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 
 ### Add your name here:
 
-----
+1. Raul Samayoa
 
 ----
 
