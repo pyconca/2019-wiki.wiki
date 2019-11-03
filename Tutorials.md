@@ -53,9 +53,7 @@ Susan Li walks you through deep learning methods for natural language processing
 
 ### Date and Time: Saturday November 16 @ 13:30
 
-Description: 
-
-Container Workflows for Python Developers
+### Description: Container Workflows for Python Developers
 
 In this workshop we will go hands on with container workflows for Python developers. Expect something for everyone -- whether you are looking to containerize your first Python application, already run your own Kubernetes cluster, need to wrangle mountains of ML, or prefer \"CI/CD to do it for me\". Let's explore how containers and the cloud can make hard things easy and developers more productive with real-world scenarios and techniques that you will start using today.
 
@@ -76,7 +74,7 @@ In this workshop we will go hands on with container workflows for Python develop
 
 ### Date and Time: Saturday November 16 4:00 - 4:55 PM
 
-Description: Query better with Django ORM
+### Description: Query better with Django ORM
 
 Django ORM is extremely powerful and is a vital part of the framework. Being simple and intuitive to use, often some of its advanced features remain unutilized, leading to inefficiencies. In this cookbook style tutorial, a selection of nontrivial query use cases will be addressed, each of which will introduce an ORM feature or two. Notable ones covered will be advanced querying techniques, database functions, performance optimization, and legacy databases. In this interactive session, participants would be encouraged to share knowledge or ask questions based on their real-life challenges related to the topic at hand. The session will end with a discussion on ORM features recently introduced in Django as well as upcoming ones.
 
@@ -100,8 +98,7 @@ Django ORM is extremely powerful and is a vital part of the framework. Being sim
 
 ### Date and Time Sunday November 17 @ noon
 
-Description:
-Python & Kubernetes a match made in the cloud
+### Description: Python & Kubernetes a match made in the cloud
 
 In this workshop, you will learn how you can deploy and scale Python applications using Kubernetes. You will quickly be introduced to the benefits of this container-orchestration system and be offered some guidelines to help you decide if it’s a tool for you. Once your machine is configured using the CLI, the remainder of the tutorial will be about deploying a Python web application in the cloud within a Kubernetes cluster.
 
@@ -123,9 +120,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 
 ### Date and Time: Sunday November 17 2:45 PM - 3:40 PM
  
-Description 
-
-A need for speed: accelerating your math with vectorization and Numpy
+### Description: A need for speed: accelerating your math with vectorization and Numpy
 
 While Python is an extremely versatile language, it isn't exactly known for its blazing performance. When developing math-intensive applications, particularly on low-power devices such as single-board computers, this can become a real issue. This talk provides an introduction to vectorization and libraries designed to support it (such as Numpy), giving you the tools you need to eliminate those pesky for loops and achieve a drastic performance boost.
 
