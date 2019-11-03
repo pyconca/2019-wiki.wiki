@@ -46,6 +46,28 @@ Susan Li walks you through deep learning methods for natural language processing
 4. Ryan Scott
 5. Raul Samayoa
 
+----
+
+----
+### Presenter Name: Aaron Wislang 
+
+### Date and Time: Saturday November 16 @ 13:30
+
+Description: 
+
+Container Workflows for Python Developers
+
+In this workshop we will go hands on with container workflows for Python developers. Expect something for everyone -- whether you are looking to containerize your first Python application, already run your own Kubernetes cluster, need to wrangle mountains of ML, or prefer \"CI/CD to do it for me\". Let's explore how containers and the cloud can make hard things easy and developers more productive with real-world scenarios and techniques that you will start using today.
+
+
+### Software requirements:
+
+
+### Add your name here:
+1.
+2.
+3.
+
 
 ----
 
@@ -68,6 +90,34 @@ Django ORM is extremely powerful and is a vital part of the framework. Being sim
 1. Serge Basso
 2. Gurinder Ghotra
 3. Ryan Scott
+
+---
+
+---
+
+
+### Presenter Name: Frédéric Harper
+
+### Date and Time Sunday November 17 @ noon
+
+Description:
+Python & Kubernetes a match made in the cloud
+
+In this workshop, you will learn how you can deploy and scale Python applications using Kubernetes. You will quickly be introduced to the benefits of this container-orchestration system and be offered some guidelines to help you decide if it’s a tool for you. Once your machine is configured using the CLI, the remainder of the tutorial will be about deploying a Python web application in the cloud within a Kubernetes cluster.
+
+
+### Software requirements:
+Bring your own computer and create a free account on DigitalOcean (use <a href='https://do.co/fred'>this link</a> for a 50$ credit for new accounts)"
+
+
+### Add your name here:
+1.
+2.
+3.
+
+----
+
+----
 
 ### Presenter Name: Kyle Kotowick
 
