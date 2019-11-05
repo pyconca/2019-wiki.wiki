@@ -64,7 +64,7 @@ In this workshop we will go hands on with container workflows for Python develop
 
 ### Add your name here:
 1. Elaine Wong
-2.
+2. Daniel Vergara
 3.
 
 
@@ -109,7 +109,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 
 
 ### Add your name here:
-1.
+1. Daniel Vergara
 2.
 3.
 
