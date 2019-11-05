@@ -63,7 +63,7 @@ In this workshop we will go hands on with container workflows for Python develop
 
 
 ### Add your name here:
-1.
+1. Elaine Wong
 2.
 3.
 
