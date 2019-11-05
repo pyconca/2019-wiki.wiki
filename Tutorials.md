@@ -45,6 +45,7 @@ Susan Li walks you through deep learning methods for natural language processing
 3. Gurinder Ghotra
 4. Ryan Scott
 5. Raul Samayoa
+6. Rachel Wang
 
 ----
 
