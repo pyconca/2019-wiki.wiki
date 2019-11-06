@@ -65,7 +65,7 @@ In this workshop we will go hands on with container workflows for Python develop
 ### Add your name here:
 1. Elaine Wong
 2. Daniel Vergara
-3.Tejinder Singh
+3. Tejinder Singh
 
 ----
 
