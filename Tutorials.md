@@ -70,6 +70,7 @@ In this workshop we will go hands on with container workflows for Python develop
 2. Daniel Vergara
 3. Tejinder Singh
 4. Swapnil Kotecha
+5. Valery Calderón  
 ----
 
 ----
@@ -93,6 +94,7 @@ Django ORM is extremely powerful and is a vital part of the framework. Being sim
 3. Ryan Scott
 4. Tejinder Singh
 5. Thomas Krennwallner
+6. Valery Calderon
 
 ---
 
@@ -115,7 +117,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 ### Add your name here:
 1. Daniel Vergara
 2. Tejinder Singh
-3. 
+3. Valery Calderon
 ----
 
 ----
