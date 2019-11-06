@@ -47,6 +47,7 @@ Susan Li walks you through deep learning methods for natural language processing
 5. Raul Samayoa
 6. Rachel Wang
 7. Tejinder Singh
+8. Swapnil Kotecha
 ----
 
 ----
@@ -66,7 +67,7 @@ In this workshop we will go hands on with container workflows for Python develop
 1. Elaine Wong
 2. Daniel Vergara
 3. Tejinder Singh
-
+4. Swapnil Kotecha
 ----
 
 ----
