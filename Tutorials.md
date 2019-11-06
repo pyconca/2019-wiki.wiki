@@ -46,7 +46,7 @@ Susan Li walks you through deep learning methods for natural language processing
 4. Ryan Scott
 5. Raul Samayoa
 6. Rachel Wang
-
+7. Tejinder Singh
 ----
 
 ----
@@ -65,8 +65,7 @@ In this workshop we will go hands on with container workflows for Python develop
 ### Add your name here:
 1. Elaine Wong
 2. Daniel Vergara
-3.
-
+3.Tejinder Singh
 
 ----
 
@@ -89,6 +88,7 @@ Django ORM is extremely powerful and is a vital part of the framework. Being sim
 1. Serge Basso
 2. Gurinder Ghotra
 3. Ryan Scott
+4. Tejinder Singh
 
 ---
 
@@ -110,9 +110,8 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 
 ### Add your name here:
 1. Daniel Vergara
-2.
-3.
-
+2. Tejinder Singh
+3. 
 ----
 
 ----
@@ -131,6 +130,6 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 ### Add your name here:
 
 1. Raul Samayoa
-
+2. Tejinder Singh
 ----
 
