@@ -48,6 +48,7 @@ Susan Li walks you through deep learning methods for natural language processing
 6. Rachel Wang
 7. Tejinder Singh
 8. Swapnil Kotecha
+9. Nimmy Thomas
 ----
 
 ----
@@ -133,5 +134,6 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 1. Raul Samayoa
 2. Tejinder Singh
 3. Thomas Krennwallner
+4. Nimmy Thomas
 ----
 
