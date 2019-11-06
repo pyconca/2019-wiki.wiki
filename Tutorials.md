@@ -92,6 +92,7 @@ Django ORM is extremely powerful and is a vital part of the framework. Being sim
 2. Gurinder Ghotra
 3. Ryan Scott
 4. Tejinder Singh
+5. Thomas Krennwallner
 
 ---
 
