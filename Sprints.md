@@ -1,27 +1,36 @@
-### PyCon Canada 2019 Sprints
+# PyCon Canada 2019 Sprints
 
--   **Registration**: <https://www.eventbrite.com/e/pycon-canada-2019-sprint-days-tickets-75989407363>
+Sprint Days are an opportunity to contribute to an open-source project of your choice in a team environment. It's a time to come together with other developers!
 
-PyCon Canada Development Sprints is a day of intensive learning and development on an open-source project of your choice, in a team environment. It's time to come together with colleagues, old and new, to share what you've learned and apply it to an open-source project.
+PyCon Canada has coordinated with Mozilla, who provided space, power, internet, chairs and tables; you bring your skills, humanity and computer!
 
-PyCon Canada provides the space and infrastructure (network, power, tables & chairs); you bring your skills, humanity, and brainpower (oh! and don't forget your computer).
+## How it works?
 
-Enter your sprint here:
+### Step 0️⃣ Register 🙏
+[Here](https://www.eventbrite.com/e/pycon-canada-2019-sprint-days-tickets-75989407363).
 
-- include links to your project
-- include project contact information
-- include new contributor tickets and on-boarding info
-- include sprint goals
-- encourage people to add their names to your sprint
+### Step 1️⃣ Add Project Below ⭐️
+Project maintainers (or even any existing project-contributor) add projects below.  Just edit this wiki.  Copy-paste and fill out a template to add an entry. Do it! Do it now! Be brave!
 
-#### Template
+### Step 2️⃣ Show Up 🍎
+
+Show up at 9 AM on Nov 18th to the Mozilla Office (366 Adelaide St W Suite 500).  Brownie points for adding your name to a specific project. 
+
+## Template
 
 ```
-## My Awesome Project
+## {My Awesome Project}
 
-* <https://github.com/my/awesome-project>
+* Project Link: <https://github.com/my/awesome-project>
 * Main Contact: [Sprinter Lead](mailto:sprinterlead@mailinator.com)
-* Interested in sprinting on This Project? Add your name:
-* [Sprinter One](mailto:sprinterone@mailinator.com)
 * Sprint tasks / issues list:  https://github.com/my/awesome-project/issues
+
+### {My Awesome Project} Sprinters
+
+Are you interested in contributing to this project, add your name below or connect with the contact above.
+
+* [Ada Lovelace](mailto:sprinterone@mailinator.com)
+* [Charles Babbage](mailto:sprinterone@mailinator.com)
+* [William Gates](mailto:sprinterone@mailinator.com)
+
 ```
