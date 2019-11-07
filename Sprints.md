@@ -23,15 +23,15 @@ None yet.  Please add yours now.  And delete this when you do.  Be a trail blaze
 ## Template
 
 ```
-## {My Awesome Project}
+### {Awesome Project}
 
 * Project Link: <https://github.com/my/awesome-project>
 * Main Contact: [Sprinter Lead](mailto:sprinterlead@mailinator.com)
 * Sprint tasks / issues list:  https://github.com/my/awesome-project/issues
 
-### {My Awesome Project} Sprinters
+#### {Awesome Project} Sprinters
 
-Are you interested in contributing to this project, add your name below or connect with the contact above.
+Add your name below or connect with the contact above to contribute to {Awesome Project}
 
 * [Ada Lovelace](mailto:sprinterone@mailinator.com)
 * [Charles Babbage](mailto:sprinterone@mailinator.com)
