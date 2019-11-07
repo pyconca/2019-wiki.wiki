@@ -97,6 +97,7 @@ Django ORM is extremely powerful and is a vital part of the framework. Being sim
 5. Thomas Krennwallner
 6. Valery Calderon
 7. Renga
+8. Paras Bhatia
 ---
 
 ---
@@ -140,5 +141,6 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 2. Tejinder Singh
 3. Thomas Krennwallner
 4. Nimmy Thomas
+5. Paras Bhatia
 ----
 
