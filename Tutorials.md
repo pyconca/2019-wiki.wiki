@@ -71,6 +71,7 @@ In this workshop we will go hands on with container workflows for Python develop
 3. Tejinder Singh
 4. Swapnil Kotecha
 5. Valery Calderón  
+6. Wei Lee
 ----
 
 ----
