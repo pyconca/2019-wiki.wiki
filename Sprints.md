@@ -14,7 +14,11 @@ Project maintainers (or even any existing project-contributor) add projects belo
 
 ### Step 2️⃣ Show Up 🍎
 
-Show up at 9 AM on Nov 18th to the Mozilla Office (366 Adelaide St W Suite 500).  Brownie points for adding your name to a specific project. 
+Show up at 9 AM on Nov 18th to the Mozilla Office (366 Adelaide St W Suite 500).  Brownie points for adding your name to a specific project.  Find the people and project you're keen to help.  Introduce yourself.  Look at the relevant links and issues.
+
+## Project List
+
+None yet.  Please add yours now.  And delete this when you do.  Be a trail blazer. 🥇
 
 ## Template
 
