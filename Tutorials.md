@@ -50,7 +50,6 @@ Susan Li walks you through deep learning methods for natural language processing
 8. Swapnil Kotecha
 9. Nimmy Thomas
 10. Thomas Krennwallner
-11. Chetan Sindhi
 ----
 
 ----
