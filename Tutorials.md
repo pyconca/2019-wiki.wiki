@@ -146,5 +146,6 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 4. Nimmy Thomas
 5. Paras Bhatia
 6. Julien Beaulieu
+7. Amal Boukhdhir
 ----
 
