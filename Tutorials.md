@@ -129,6 +129,8 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 1. Daniel Vergara
 2. Tejinder Singh
 3. Valery Calderon
+4. Mike Kelly
+
 ----
 
 ----
