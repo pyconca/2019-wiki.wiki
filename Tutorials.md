@@ -78,6 +78,8 @@ In this workshop we will go hands on with container workflows for Python develop
 5. Valery Calderón  
 6. Wei Lee
 7. Amal Boukhdhir
+8. Mike Kelly
+
 ----
 
 ----
