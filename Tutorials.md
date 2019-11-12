@@ -140,6 +140,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 4. Mike Kelly
 5. Gurpreet Dhillon
 6. Rohit Garg
+7. Marc Laforet
 
 ----
 
