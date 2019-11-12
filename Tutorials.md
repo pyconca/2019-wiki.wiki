@@ -55,6 +55,7 @@ Susan Li walks you through deep learning methods for natural language processing
 13. Maxime Leroux
 14. Nadia Rauch
 15. Shohei Kato
+16. Pek Chhan
 ----
 
 ----
