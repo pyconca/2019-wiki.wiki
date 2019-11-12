@@ -18,7 +18,17 @@ Show up at 9 AM on Nov 18th to the Mozilla Office (366 Adelaide St W Suite 500).
 
 ## Project List
 
-None yet.  Please add yours now.  And delete this when you do.  Be a trail blazer. 🥇
+### pylint
+
+* Project Link: https://github.com/PyCQA/pylint
+* Main Contact: Looking for a guide/volunteer! :)
+* Sprint tasks / issues list:  https://github.com/PyCQA/pylint/issues?q=is%3Aopen+is%3Aissue+label%3A%22contributor+friendly%22
+
+#### pylint Sprinters
+
+Add your name below or connect with the contact above to contribute to pylint.
+
+* [Andy Palmer](mailto:contactninezerzeronine@gmail.com)
 
 ## Template
 
