@@ -56,6 +56,8 @@ Susan Li walks you through deep learning methods for natural language processing
 14. Nadia Rauch
 15. Shohei Kato
 16. Pek Chhan
+17. Gurpreet Dhillon
+18. Rohit Garg
 ----
 
 ----
@@ -81,6 +83,8 @@ In this workshop we will go hands on with container workflows for Python develop
 7. Amal Boukhdhir
 8. Mike Kelly
 9. Jessica David
+10.Gurpreet Dhillon
+11. Rohit Garg
 
 ----
 
@@ -109,6 +113,8 @@ Django ORM is extremely powerful and is a vital part of the framework. Being sim
 7. Renga
 8. Paras Bhatia
 1. Vincent Poirier
+10. Gurpreet Dhillon
+11. Rohit Garg
 ---
 
 ---
@@ -132,6 +138,8 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 2. Tejinder Singh
 3. Valery Calderon
 4. Mike Kelly
+5.Gurpreet Dhillon
+6. Rohit Garg
 
 ----
 
