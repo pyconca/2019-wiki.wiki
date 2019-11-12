@@ -83,7 +83,7 @@ In this workshop we will go hands on with container workflows for Python develop
 7. Amal Boukhdhir
 8. Mike Kelly
 9. Jessica David
-10.Gurpreet Dhillon
+10. Gurpreet Dhillon
 11. Rohit Garg
 
 ----
@@ -138,7 +138,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 2. Tejinder Singh
 3. Valery Calderon
 4. Mike Kelly
-5.Gurpreet Dhillon
+5. Gurpreet Dhillon
 6. Rohit Garg
 
 ----
