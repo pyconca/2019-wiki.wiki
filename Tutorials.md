@@ -59,6 +59,7 @@ Susan Li walks you through deep learning methods for natural language processing
 17. Gurpreet Dhillon
 18. Rohit Garg
 19. Ashley Ee
+20. Rahul Malhotra
 ----
 
 ----
@@ -86,6 +87,7 @@ In this workshop we will go hands on with container workflows for Python develop
 9. Jessica David
 10. Gurpreet Dhillon
 11. Rohit Garg
+12. Rahul Malhotra
 
 ----
 
@@ -142,6 +144,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 5. Gurpreet Dhillon
 6. Rohit Garg
 7. Marc Laforet
+8. Rahul Malhotra
 
 ----
 
@@ -170,5 +173,6 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 8. Maxime Leroux
 9. Vincent Poirier
 10. David Ing
+11. Rahul Malhotra
 ----
 
