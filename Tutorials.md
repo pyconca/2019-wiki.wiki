@@ -58,6 +58,7 @@ Susan Li walks you through deep learning methods for natural language processing
 16. Pek Chhan
 17. Gurpreet Dhillon
 18. Rohit Garg
+19. Ashley Ee
 ----
 
 ----
