@@ -60,6 +60,7 @@ Susan Li walks you through deep learning methods for natural language processing
 18. Rohit Garg
 19. Ashley Ee
 20. Rahul Malhotra
+21. Victoria Mothersill
 ----
 
 ----
@@ -88,6 +89,7 @@ In this workshop we will go hands on with container workflows for Python develop
 10. Gurpreet Dhillon
 11. Rohit Garg
 12. Rahul Malhotra
+13. Victoria Mothersill
 
 ----
 
@@ -176,5 +178,6 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 10. David Ing
 11. Rahul Malhotra
 12. Jean-Michel Plourde
+13. Victoria Mothersill
 ----
 
