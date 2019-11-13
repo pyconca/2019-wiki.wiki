@@ -65,6 +65,7 @@ Susan Li walks you through deep learning methods for natural language processing
 23. Robert Mix
 24. Jeremy Stairs
 25. Ian Preston
+26. Fatima Taj
 ----
 
 ----
