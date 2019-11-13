@@ -61,6 +61,7 @@ Susan Li walks you through deep learning methods for natural language processing
 19. Ashley Ee
 20. Rahul Malhotra
 21. Victoria Mothersill
+22. Atticus Yang
 ----
 
 ----
@@ -90,6 +91,7 @@ In this workshop we will go hands on with container workflows for Python develop
 11. Rohit Garg
 12. Rahul Malhotra
 13. Victoria Mothersill
+14. Atticus Yang
 
 ----
 
