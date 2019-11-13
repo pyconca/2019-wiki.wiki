@@ -164,6 +164,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 8. Rahul Malhotra
 9. Robert Mix
 10. Maia Haltiner
+11. Maxim Ulyanov
 ----
 
 ----
