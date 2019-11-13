@@ -93,6 +93,7 @@ In this workshop we will go hands on with container workflows for Python develop
 12. Rahul Malhotra
 13. Victoria Mothersill
 14. Atticus Yang
+15. Robert Mix
 
 ----
 
@@ -151,6 +152,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 6. Rohit Garg
 7. Marc Laforet
 8. Rahul Malhotra
+9. Robert Mix
 
 ----
 
