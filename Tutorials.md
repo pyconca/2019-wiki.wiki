@@ -64,6 +64,7 @@ Susan Li walks you through deep learning methods for natural language processing
 22. Atticus Yang
 23. Robert Mix
 24. Jeremy Stairs
+25. Ian Preston
 ----
 
 ----
@@ -95,6 +96,7 @@ In this workshop we will go hands on with container workflows for Python develop
 13. Victoria Mothersill
 14. Atticus Yang
 15. Robert Mix
+16. Ian Preston
 
 ----
 
