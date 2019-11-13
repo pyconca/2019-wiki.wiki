@@ -97,6 +97,7 @@ In this workshop we will go hands on with container workflows for Python develop
 14. Atticus Yang
 15. Robert Mix
 16. Ian Preston
+17. Kavita Srinivasan
 
 ----
 
