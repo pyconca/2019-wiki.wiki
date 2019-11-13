@@ -168,6 +168,7 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 6. Julien Beaulieu
 7. Amal Boukhdhir
 8. Maxime Leroux
-1. Vincent Poirier
+9. Vincent Poirier
+10. David Ing
 ----
 
