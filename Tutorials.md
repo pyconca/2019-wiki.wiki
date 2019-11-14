@@ -104,6 +104,7 @@ In this workshop we will go hands on with container workflows for Python develop
 17. Kavita Srinivasan
 18. Maia Haltiner
 19. Hughie Coles
+20. Saeed Shoaraee
 
 ----
 
@@ -138,6 +139,7 @@ Django ORM is extremely powerful and is a vital part of the framework. Being sim
 13. Robert Mix
 14. Maia Haltiner
 15. Hughie Coles
+16. Saeed Shoaraee
 ---
 
 ---
@@ -169,6 +171,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 10. Maia Haltiner
 11. Maxim Ulyanov
 12. Hughie Coles
+13. Saeed Shoaraee
 ----
 
 ----
@@ -199,5 +202,6 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 11. Rahul Malhotra
 12. Jean-Michel Plourde
 13. Victoria Mothersill
+14. Saeed Shoaraee
 ----
 
