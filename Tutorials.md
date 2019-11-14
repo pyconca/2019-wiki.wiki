@@ -192,6 +192,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 16. Sabeur Lafi
 17. Zohreh Hosseinzadeh
 18. Jasminder Kaur
+19. Karthik Balakrishnan
 ----
 
 ----
