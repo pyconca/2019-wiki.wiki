@@ -106,6 +106,7 @@ In this workshop we will go hands on with container workflows for Python develop
 18. Maia Haltiner
 19. Hughie Coles
 20. Saeed Shoaraee
+21. Johnny Cochrane
 
 ----
 
