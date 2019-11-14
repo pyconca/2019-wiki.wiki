@@ -118,6 +118,7 @@ In this workshop we will go hands on with container workflows for Python develop
 26. Zohreh Hosseinzadeh
 27. Jasminder Kaur
 28. Karthik Balakrishnan
+29. Anthony Tan
 ----
 
 ----
@@ -193,6 +194,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 17. Zohreh Hosseinzadeh
 18. Jasminder Kaur
 19. Karthik Balakrishnan
+20. Anthony Tan
 ----
 
 ----
