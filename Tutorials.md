@@ -73,7 +73,8 @@ Susan Li walks you through deep learning methods for natural language processing
 31. Kyrylo Bessonov
 32. Obiamaka Agbaneje
 33. Sabeur Lafi
-24. Karthik Balakrishnan
+34. Karthik Balakrishnan
+35. Daniel Jordán
 ----
 
 ----
@@ -119,6 +120,7 @@ In this workshop we will go hands on with container workflows for Python develop
 27. Jasminder Kaur
 28. Karthik Balakrishnan
 29. Anthony Tan
+30. Daniel Jordán
 ----
 
 ----
