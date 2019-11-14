@@ -35,9 +35,7 @@ Add your name below or connect with the contact above to contribute to pylint.
 * Project Link: <https://github.com/rantav/flask-restful-swagger>
 * Main Contact: [Niall Byrne](mailto:niall@niallbyrne.ca)
 * Sprint tasks / issues list:  
-  - Complete Test Coverage
-  - https://github.com/rantav/flask-restful-swagger/issues
-  - Cut a new release for folks using this package
+  - https://github.com/rantav/flask-restful-swagger/tree/pipeline/contributing
 #### **flask-restful-swagger** Sprinters
 
 Add your name below:  
