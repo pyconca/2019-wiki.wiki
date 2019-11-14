@@ -71,6 +71,7 @@ Susan Li walks you through deep learning methods for natural language processing
 29. Kelly Bell
 30. Johnny Cochrane
 31. Kyrylo Bessonov
+32. Obiamaka Agbaneje
 ----
 
 ----
@@ -178,6 +179,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 12. Hughie Coles
 13. Saeed Shoaraee
 14. Kyrylo Bessonov
+15. Obiamaka Agbaneje
 ----
 
 ----
@@ -211,5 +213,6 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 14. Saeed Shoaraee
 15. Kyrylo Bessonov
 16. Alissa Brayley
+17. Obiamaka Agbaneje
 ----
 
