@@ -109,6 +109,7 @@ In this workshop we will go hands on with container workflows for Python develop
 20. Saeed Shoaraee
 21. Johnny Cochrane
 22. Kyrylo Bessonov
+23. Paras Bhatia
 ----
 
 ----
