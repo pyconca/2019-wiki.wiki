@@ -128,6 +128,7 @@ In this workshop we will go hands on with container workflows for Python develop
 31. Joao MC Teixeira
 32. Santiago Mendoza
 33. Ann Cascarano 
+34. Alan J Castonguay
 ----
 
 ----
@@ -206,6 +207,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 20. Anthony Tan
 21. Joao MC Teixeira
 22. Santiago Mendoza
+23. Alan J Castonguay
 ----
 
 ----
