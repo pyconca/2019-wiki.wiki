@@ -134,6 +134,7 @@ In this workshop we will go hands on with container workflows for Python develop
 35. Gabriel Campanella
 36. Anatoli Chiciuc
 37. Abe Chan
+38. Inderpreet S. Baweja
 ----
 
 ----
@@ -215,6 +216,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 22. Santiago Mendoza
 23. Alan J Castonguay
 24. Abe Chan
+25. Inderpreet S. Baweja
 ----
 
 ----
@@ -255,5 +257,6 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 21. Andy Palmer
 22. Joao MC Teixeira
 23. Santiago Mendoza
+24. Inderpreet S. Baweja
 ----
 
