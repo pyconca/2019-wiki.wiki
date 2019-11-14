@@ -72,6 +72,7 @@ Susan Li walks you through deep learning methods for natural language processing
 30. Johnny Cochrane
 31. Kyrylo Bessonov
 32. Obiamaka Agbaneje
+33. Daniel Jordán
 ----
 
 ----
@@ -112,6 +113,7 @@ In this workshop we will go hands on with container workflows for Python develop
 22. Kyrylo Bessonov
 23. Paras Bhatia
 24. Serge Basso
+25. Daniel Jordán
 ----
 
 ----
