@@ -76,6 +76,7 @@ Susan Li walks you through deep learning methods for natural language processing
 34. Karthik Balakrishnan
 35. Daniel Jordán
 36. Joao MC Teixeira
+37. Marni Tam
 ----
 
 ----
