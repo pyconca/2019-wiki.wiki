@@ -73,6 +73,7 @@ Susan Li walks you through deep learning methods for natural language processing
 31. Kyrylo Bessonov
 32. Obiamaka Agbaneje
 33. Sabeur Lafi
+24. Karthik Balakrishnan
 ----
 
 ----
