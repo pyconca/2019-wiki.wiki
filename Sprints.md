@@ -43,6 +43,20 @@ Add your name below:
 
 * Your name here
 
+### Iodide & Pyodide
+
+Iodide & Pyodide bring the python scientific computing to the web browser
+
+* Project Link: https://iodide.io
+* Main Contact: [wlach](mailto:wlachance@mozilla.com)
+* Sprint tasks / issues list: 
+  https://github.com/iodide-project/iodide/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22
+  https://github.com/iodide-project/pyodide/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22
+
+#### Iodide Sprinters
+
+Add your name below or connect with the contact above to contribute
+
 ## Template
 
 ```
