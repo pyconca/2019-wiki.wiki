@@ -41,7 +41,7 @@ Add your name below or connect with the contact above to contribute to pylint.
 #### **flask-restful-swagger** Sprinters
 
 Add your name below:  
-(This is a really simple swagger parser. Very low barrier to entry for contributors, mostly just writing some unit tests for a project that badly needs bit of attention.)
+(This is a really simple swagger parser. Very low barrier to entry for contributors, mostly just writing some unit tests for a project that badly needs a bit of attention.)
 
 * Your name here
 
