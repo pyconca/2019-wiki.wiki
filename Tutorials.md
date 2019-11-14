@@ -69,6 +69,7 @@ Susan Li walks you through deep learning methods for natural language processing
 27. David Reiss
 28. Maxim Ulyanov
 29. Kelly Bell
+30. Johnny Cochrane
 ----
 
 ----
