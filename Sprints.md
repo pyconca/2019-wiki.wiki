@@ -30,6 +30,21 @@ Add your name below or connect with the contact above to contribute to pylint.
 
 * [Andy Palmer](mailto:contactninezerzeronine@gmail.com)
 
+### **flask-restful-swagger**
+
+* Project Link: <https://github.com/rantav/flask-restful-swagger>
+* Main Contact: [Niall Byrne](mailto:niall@niallbyrne.ca)
+* Sprint tasks / issues list:  
+  - Complete Test Coverage
+  - https://github.com/rantav/flask-restful-swagger/issues
+  - Cut a new release for folks using this package
+#### **flask-restful-swagger** Sprinters
+
+Add your name below:  
+(This is a really simple swagger parser. Very low barrier to entry for contributors, mostly just writing some unit tests for a project that badly needs bit of attention.)
+
+* Your name here
+
 ## Template
 
 ```
