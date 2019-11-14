@@ -70,6 +70,7 @@ Susan Li walks you through deep learning methods for natural language processing
 28. Maxim Ulyanov
 29. Kelly Bell
 30. Johnny Cochrane
+31. Kyrylo Bessonov
 ----
 
 ----
@@ -107,7 +108,7 @@ In this workshop we will go hands on with container workflows for Python develop
 19. Hughie Coles
 20. Saeed Shoaraee
 21. Johnny Cochrane
-
+22. Kyrylo Bessonov
 ----
 
 ----
@@ -142,6 +143,7 @@ Django ORM is extremely powerful and is a vital part of the framework. Being sim
 14. Maia Haltiner
 15. Hughie Coles
 16. Saeed Shoaraee
+17. Kyrylo Bessonov
 ---
 
 ---
@@ -174,6 +176,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 11. Maxim Ulyanov
 12. Hughie Coles
 13. Saeed Shoaraee
+14. Kyrylo Bessonov
 ----
 
 ----
@@ -205,5 +208,6 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 12. Jean-Michel Plourde
 13. Victoria Mothersill
 14. Saeed Shoaraee
+15. Kyrylo Bessonov
 ----
 
