@@ -80,6 +80,7 @@ Susan Li walks you through deep learning methods for natural language processing
 38. Santiago Mendoza
 39. Chaya Danzinger
 40. Abe Chan
+41. Inderpreet S. Baweja
 ----
 
 ----
