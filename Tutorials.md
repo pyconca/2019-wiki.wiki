@@ -103,6 +103,7 @@ In this workshop we will go hands on with container workflows for Python develop
 16. Ian Preston
 17. Kavita Srinivasan
 18. Maia Haltiner
+19. Hughie Coles
 
 ----
 
@@ -136,6 +137,7 @@ Django ORM is extremely powerful and is a vital part of the framework. Being sim
 12. jean-Michel Plourde
 13. Robert Mix
 14. Maia Haltiner
+15. Hughie Coles
 ---
 
 ---
@@ -166,6 +168,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 9. Robert Mix
 10. Maia Haltiner
 11. Maxim Ulyanov
+12. Hughie Coles
 ----
 
 ----
