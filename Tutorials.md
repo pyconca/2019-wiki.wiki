@@ -129,6 +129,7 @@ In this workshop we will go hands on with container workflows for Python develop
 32. Santiago Mendoza
 33. Ann Cascarano 
 34. Alan J Castonguay
+35. Gabriel Campanella
 ----
 
 ----
