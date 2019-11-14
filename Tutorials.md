@@ -117,6 +117,7 @@ In this workshop we will go hands on with container workflows for Python develop
 25. Sabeur Lafi
 26. Zohreh Hosseinzadeh
 27. Jasminder Kaur
+28. Karthik Balakrishnan
 ----
 
 ----
