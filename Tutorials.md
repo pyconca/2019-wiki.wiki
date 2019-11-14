@@ -72,7 +72,7 @@ Susan Li walks you through deep learning methods for natural language processing
 30. Johnny Cochrane
 31. Kyrylo Bessonov
 32. Obiamaka Agbaneje
-33. Daniel Jordán
+33. Sabeur Lafi
 ----
 
 ----
@@ -113,7 +113,7 @@ In this workshop we will go hands on with container workflows for Python develop
 22. Kyrylo Bessonov
 23. Paras Bhatia
 24. Serge Basso
-25. Daniel Jordán
+25. Sabeur Lafi
 ----
 
 ----
@@ -183,6 +183,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 13. Saeed Shoaraee
 14. Kyrylo Bessonov
 15. Obiamaka Agbaneje
+16. Sabeur Lafi
 ----
 
 ----
@@ -217,5 +218,6 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 15. Kyrylo Bessonov
 16. Alissa Brayley
 17. Obiamaka Agbaneje
+18. Sabeur Lafi
 ----
 
