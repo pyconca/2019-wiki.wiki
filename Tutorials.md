@@ -75,6 +75,7 @@ Susan Li walks you through deep learning methods for natural language processing
 33. Sabeur Lafi
 34. Karthik Balakrishnan
 35. Daniel Jordán
+36. Joao MC Teixeira
 ----
 
 ----
@@ -121,6 +122,7 @@ In this workshop we will go hands on with container workflows for Python develop
 28. Karthik Balakrishnan
 29. Anthony Tan
 30. Daniel Jordán
+31. Joao MC Teixeira
 ----
 
 ----
@@ -197,6 +199,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 18. Jasminder Kaur
 19. Karthik Balakrishnan
 20. Anthony Tan
+21. Joao MC Teixeira
 ----
 
 ----
@@ -235,5 +238,6 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 19. Zohreh Hosseinzadeh
 20. Jasminder Kaur
 21. Andy Palmer
+22. Joao MC Teixeira
 ----
 
