@@ -151,6 +151,7 @@ In this workshop we will go hands on with container workflows for Python develop
 43. Ji Chen
 44. Sanoar Khan
 45. Howard Schneider
+46. Razvan Peteanu
 ----
 
 ----
@@ -237,6 +238,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 26. Razaik Boparai
 27. Pierre Paul Lefebvre
 28. Sanoar Khan
+29. Razvan Peteanu
 ----
 
 ----
