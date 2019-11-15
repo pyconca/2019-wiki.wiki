@@ -277,6 +277,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 38. Julius D'Silva
 39. Jeremy Stairs
 40. Kerem Balci
+41. Gurinder Ghotra
 ----
 
 ----
