@@ -231,6 +231,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 24. Abe Chan
 25. Inderpreet S. Baweja
 26. Razaik Boparai
+27. Pierre Paul Lefebvre
 ----
 
 ----
