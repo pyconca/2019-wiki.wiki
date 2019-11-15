@@ -82,6 +82,7 @@ Susan Li walks you through deep learning methods for natural language processing
 40. Abe Chan
 41. Inderpreet S. Baweja
 42. Jean-Francois Labonte
+43. Marie-Christine Bastarache-R.
 ----
 
 ----
