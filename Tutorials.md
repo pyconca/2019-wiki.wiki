@@ -86,6 +86,7 @@ Susan Li walks you through deep learning methods for natural language processing
 44. Mabrouk Ouchen
 45. Amine Hedroug
 R.
+46. Razaik Boparai
 ----
 
 ----
@@ -142,6 +143,7 @@ In this workshop we will go hands on with container workflows for Python develop
 38. Inderpreet S. Baweja
 39. Mabrouk Ouchen
 40. Amine Hedroug
+41. Razaik Boparai
 ----
 
 ----
@@ -225,6 +227,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 23. Alan J Castonguay
 24. Abe Chan
 25. Inderpreet S. Baweja
+26. Razaik Boparai
 ----
 
 ----
