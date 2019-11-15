@@ -203,6 +203,7 @@ Django ORM is extremely powerful and is a vital part of the framework. Being sim
 21. Igor Vasilev
 22. Michael Dennis
 23. Daniel Adam Cebula
+24. Ethan Morrill-Ploum
 ---
 
 ---
