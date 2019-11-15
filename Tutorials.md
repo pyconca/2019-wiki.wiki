@@ -97,6 +97,7 @@ Waitlist:
 1. Andrew Francis
 2. Julius D'Silva
 3. Swarnika Tiwari
+4. Sunmin Kim
 ----
 
 ----
