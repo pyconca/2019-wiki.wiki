@@ -150,6 +150,7 @@ In this workshop we will go hands on with container workflows for Python develop
 42. Ronald Lira
 43. Ji Chen
 44. Sanoar Khan
+45. Howard Schneider
 ----
 
 ----
