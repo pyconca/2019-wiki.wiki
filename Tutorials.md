@@ -253,6 +253,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 29. Razvan Peteanu
 30. Michael Dennis
 31. Daniel Adam Cebula
+32. Brandon Wells
 ----
 
 ----
