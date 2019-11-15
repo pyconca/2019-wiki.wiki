@@ -91,7 +91,7 @@ Susan Li walks you through deep learning methods for natural language processing
 49. Saman A. Pour
 50. Sanoar Khan
 
-#### This tutorial is now full (room capacity is 50. If you no longer wish to attend, please remove yourself so others on the waitlist can. 
+#### This tutorial is now full (room capacity is 50). If you no longer wish to attend, please remove yourself so others on the waitlist can. 
 
 Waitlist:
 1. Andrew Francis
