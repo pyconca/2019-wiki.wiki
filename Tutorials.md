@@ -166,6 +166,10 @@ In this workshop we will go hands on with container workflows for Python develop
 50. David Lieu
 ----
 
+This tutorial is now full (room capacity is 50). If you no longer wish to attend, please remove yourself so others on the waitlist can.
+Waitlist:
+
+Julius D'Silva
 ----
 ### Presenter Name: Mafinar Khan
 
@@ -268,6 +272,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 35. Harsh Patel
 36. Saisivaramaprasad Rayabharapu
 37. Sunmin Kim
+38. Julius D'Silva
 ----
 
 ----
