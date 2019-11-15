@@ -173,6 +173,7 @@ In this workshop we will go hands on with container workflows for Python develop
 Waitlist:
 1. Julius D'Silva
 2. Nauman Rana
+3. Jason Klimock
 ----
 
 ----
@@ -284,6 +285,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 43. Jean-Francois Labonte
 44. Nauman Rana
 45. Rachel Wang
+46. Jason Klimock
 ----
 
 ----
@@ -336,5 +338,6 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 33. Swarnika Tiwari
 34. David Lieu
 35. Sunmin Kim
+36. Jason Klimock
 ----
 
