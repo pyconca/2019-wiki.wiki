@@ -263,6 +263,8 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 32. Brandon Wells
 33. Chaya Danzinger
 34. David Lieu
+35. Harsh Patel
+36. Saisivaramaprasad Rayabharapu
 ----
 
 ----
