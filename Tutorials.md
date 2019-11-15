@@ -286,6 +286,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 44. Nauman Rana
 45. Rachel Wang
 46. Jason Klimock
+47. Vrishti Dutta
 ----
 
 ----
