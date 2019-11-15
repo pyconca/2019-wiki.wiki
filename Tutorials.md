@@ -162,6 +162,7 @@ In this workshop we will go hands on with container workflows for Python develop
 47. Daniel Adam Cebula
 48. Zhaolong Zhu
 49. Brandon Wells
+50. David Lieu
 ----
 
 ----
@@ -208,6 +209,7 @@ Django ORM is extremely powerful and is a vital part of the framework. Being sim
 26. Mandeep Ahlawat
 27. Daniele Brandimarte
 28. Mike Bechard
+29. David Lieu
 ---
 
 ---
@@ -260,6 +262,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 31. Daniel Adam Cebula
 32. Brandon Wells
 33. Chaya Danzinger
+34. David Lieu
 ----
 
 ----
@@ -310,5 +313,6 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 31. Daniel Adam Cebula
 32. Kim Estelo
 33. Swarnika Tiwari
+34. David Lieu
 ----
 
