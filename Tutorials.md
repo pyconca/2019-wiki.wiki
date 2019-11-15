@@ -95,7 +95,7 @@ Susan Li walks you through deep learning methods for natural language processing
 
 Waitlist:
 1. Andrew Francis
-
+2. Julius D'Silva
 ----
 
 ----
