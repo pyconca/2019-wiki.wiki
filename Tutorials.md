@@ -211,6 +211,7 @@ Django ORM is extremely powerful and is a vital part of the framework. Being sim
 27. Daniele Brandimarte
 28. Mike Bechard
 29. David Lieu
+30. Sunmin Kim
 ---
 
 ---
@@ -266,6 +267,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 34. David Lieu
 35. Harsh Patel
 36. Saisivaramaprasad Rayabharapu
+37. Sunmin Kim
 ----
 
 ----
@@ -317,5 +319,6 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 32. Kim Estelo
 33. Swarnika Tiwari
 34. David Lieu
+35. Sunmin Kim
 ----
 
