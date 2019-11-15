@@ -174,6 +174,7 @@ Waitlist:
 1. Julius D'Silva
 2. Nauman Rana
 3. Jason Klimock
+4. Xavier Mercure-Gagnon
 ----
 
 ----
