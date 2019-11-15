@@ -161,6 +161,7 @@ In this workshop we will go hands on with container workflows for Python develop
 46. Razvan Peteanu
 47. Daniel Adam Cebula
 48. Zhaolong Zhu
+49. Brandon Wells
 ----
 
 ----
