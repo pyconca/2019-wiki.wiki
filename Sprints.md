@@ -30,6 +30,7 @@ Add your name below or connect with the contact above to contribute to pylint.
 
 * [Andy Palmer](mailto:contactninezerzeronine@gmail.com)
 * [Gurinder Ghotra](mailto:gurinderdev@gmail.com)
+* [Joao MC Teixeira](mailto:joaomcteixeira@gmail.com)
 
 ### **flask-restful-swagger**
 
