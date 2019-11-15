@@ -152,6 +152,7 @@ In this workshop we will go hands on with container workflows for Python develop
 44. Sanoar Khan
 45. Howard Schneider
 46. Razvan Peteanu
+47. Daniel Adam Cebula
 ----
 
 ----
@@ -192,6 +193,7 @@ Django ORM is extremely powerful and is a vital part of the framework. Being sim
 20. Mohesan Sreekuladevan
 21. Igor Vasilev
 22. Michael Dennis
+23. Daniel Adam Cebula
 ---
 
 ---
@@ -241,6 +243,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 28. Sanoar Khan
 29. Razvan Peteanu
 30. Michael Dennis
+31. Daniel Adam Cebula
 ----
 
 ----
