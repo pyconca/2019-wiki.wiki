@@ -275,6 +275,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 36. Saisivaramaprasad Rayabharapu
 37. Sunmin Kim
 38. Julius D'Silva
+39. Jeremy Stairs
 ----
 
 ----
