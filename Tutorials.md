@@ -175,6 +175,7 @@ Waitlist:
 2. Nauman Rana
 3. Jason Klimock
 4. Xavier Mercure-Gagnon
+5. Imran Ariffin
 ----
 
 ----
