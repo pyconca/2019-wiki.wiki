@@ -282,6 +282,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 41. Gurinder Ghotra
 42. Susan Shu Chang
 43. Jean-Francois Labonte
+44. Nauman Rana
 ----
 
 ----
