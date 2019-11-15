@@ -29,6 +29,7 @@ Show up at 9 AM on Nov 18th to the Mozilla Office (366 Adelaide St W Suite 500).
 Add your name below or connect with the contact above to contribute to pylint.
 
 * [Andy Palmer](mailto:contactninezerzeronine@gmail.com)
+* [Gurinder Ghotra](mailto:gurinderdev@gmail.com)
 
 ### **flask-restful-swagger**
 
