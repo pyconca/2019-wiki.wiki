@@ -171,6 +171,7 @@ In this workshop we will go hands on with container workflows for Python develop
 
 Waitlist:
 1. Julius D'Silva
+2. Nauman Rana
 ----
 
 ----
