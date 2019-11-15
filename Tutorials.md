@@ -82,7 +82,10 @@ Susan Li walks you through deep learning methods for natural language processing
 40. Abe Chan
 41. Inderpreet S. Baweja
 42. Jean-Francois Labonte
-43. Marie-Christine Bastarache-R.
+43. Marie-Christine Bastarache-
+44. Mabrouk Ouchen
+45. Amine Hedroug
+R.
 ----
 
 ----
@@ -137,6 +140,8 @@ In this workshop we will go hands on with container workflows for Python develop
 36. Anatoli Chiciuc
 37. Abe Chan
 38. Inderpreet S. Baweja
+39. Mabrouk Ouchen
+40. Amine Hedroug
 ----
 
 ----
@@ -262,5 +267,7 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 23. Santiago Mendoza
 24. Inderpreet S. Baweja
 25. Tim von Hahn
+26. Mabrouk Ouchen
+27. Amine Hedroug
 ----
 
