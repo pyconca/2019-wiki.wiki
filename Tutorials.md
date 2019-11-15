@@ -89,6 +89,7 @@ Susan Li walks you through deep learning methods for natural language processing
 47. Ronald Lira
 48. Ji Chen
 49. Saman A. Pour
+50. Sanoar Khan
 ----
 
 ----
@@ -148,6 +149,7 @@ In this workshop we will go hands on with container workflows for Python develop
 41. Razaik Boparai
 42. Ronald Lira
 43. Ji Chen
+44. Sanoar Khan
 ----
 
 ----
@@ -233,6 +235,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 25. Inderpreet S. Baweja
 26. Razaik Boparai
 27. Pierre Paul Lefebvre
+28. Sanoar Khan
 ----
 
 ----
