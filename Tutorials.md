@@ -96,6 +96,7 @@ Susan Li walks you through deep learning methods for natural language processing
 Waitlist:
 1. Andrew Francis
 2. Julius D'Silva
+3. Swarnika Tiwari
 ----
 
 ----
@@ -160,6 +161,7 @@ In this workshop we will go hands on with container workflows for Python develop
 46. Razvan Peteanu
 47. Daniel Adam Cebula
 48. Zhaolong Zhu
+49. Swarnika Tiwari
 ----
 
 ----
@@ -300,5 +302,6 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 30. Ji Chen
 31. Daniel Adam Cebula
 32. Kim Estelo
+33. Swarnika Tiwari
 ----
 
