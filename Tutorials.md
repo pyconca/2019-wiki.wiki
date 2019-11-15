@@ -191,6 +191,7 @@ Django ORM is extremely powerful and is a vital part of the framework. Being sim
 19. Jasminder Kaur
 20. Mohesan Sreekuladevan
 21. Igor Vasilev
+22. Michael Dennis
 ---
 
 ---
@@ -239,6 +240,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 27. Pierre Paul Lefebvre
 28. Sanoar Khan
 29. Razvan Peteanu
+30. Michael Dennis
 ----
 
 ----
