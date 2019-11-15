@@ -87,6 +87,7 @@ Susan Li walks you through deep learning methods for natural language processing
 45. Amine Hedroug
 46. Razaik Boparai
 47. Ronald Lira
+48. Ji Chen
 ----
 
 ----
@@ -145,6 +146,7 @@ In this workshop we will go hands on with container workflows for Python develop
 40. Amine Hedroug
 41. Razaik Boparai
 42. Ronald Lira
+43. Ji Chen
 ----
 
 ----
@@ -275,5 +277,6 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 27. Amine Hedroug
 28. Ali Jina
 29. Ronald Lira
+30. Ji Chen
 ----
 
