@@ -60,6 +60,21 @@ Iodide & Pyodide bring the python scientific computing to the web browser
 
 * [Pratik Sanghvi](mailto:pratiksanghvi.2016@gmail.com)
 
+### Commitizen
+
+Python 3 command line utility to standardize commit messages and bump version.  
+We're working on generating changelog from commits and an easier customization method!
+
+* Project Link: [https://github.com/Woile/commitizen](https://github.com/Woile/commitizen)
+* Main Contact: [Wei Lee](mailto:weilee.rx@gmail.com)
+* Sprint tasks / issues list:  [https://github.com/Woile/commitizen/issues](https://github.com/Woile/commitizen/issues)
+
+#### Commitizen Sprinters
+
+Add your name below or connect with the contact above to contribute to Commitizen
+* [Wei Lee](mailto:weilee.rx@gmail.com)
+
+
 ## Template
 
 ```
