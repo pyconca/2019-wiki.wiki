@@ -166,10 +166,12 @@ In this workshop we will go hands on with container workflows for Python develop
 50. David Lieu
 ----
 
-This tutorial is now full (room capacity is 50). If you no longer wish to attend, please remove yourself so others on the waitlist can.
-Waitlist:
+#### This tutorial is now full (room capacity is 50). If you no longer wish to attend, please remove yourself so others on the waitlist can. 
 
-Julius D'Silva
+Waitlist:
+1. Julius D'Silva
+----
+
 ----
 ### Presenter Name: Mafinar Khan
 
