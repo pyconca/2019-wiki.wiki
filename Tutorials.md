@@ -287,6 +287,8 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 45. Rachel Wang
 46. Jason Klimock
 47. Vrishti Dutta
+48. Xavier Mercure-Gagnon
+49. Jérémy Laurent
 ----
 
 ----
