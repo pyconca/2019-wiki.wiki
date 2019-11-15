@@ -259,7 +259,6 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 18. Jasminder Kaur
 19. Karthik Balakrishnan
 20. Anthony Tan
-21. Joao MC Teixeira
 22. Santiago Mendoza
 23. Alan J Castonguay
 24. Abe Chan
