@@ -88,6 +88,7 @@ Susan Li walks you through deep learning methods for natural language processing
 46. Razaik Boparai
 47. Ronald Lira
 48. Ji Chen
+49. Saman A. Pour
 ----
 
 ----
