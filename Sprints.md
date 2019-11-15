@@ -59,7 +59,7 @@ Iodide & Pyodide bring the python scientific computing to the web browser
 #### Iodide Sprinters
 
 * [Pratik Sanghvi](mailto:pratiksanghvi.2016@gmail.com)
-* [Imran Ariffin](mailto: ariffin.imran@gmail.com)
+* [Imran Ariffin](mailto:ariffin.imran@gmail.com)
 
 ### Commitizen
 
