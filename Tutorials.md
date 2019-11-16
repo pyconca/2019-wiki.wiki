@@ -99,6 +99,7 @@ Waitlist:
 4. Sunmin Kim
 5. Qinglei Zhang
 6. Gabriele Marras
+7. Jaideep Bajwa
 ----
 
 ----
@@ -292,7 +293,10 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 49. Jérémy Laurent
 50. Imran Ariffin
 ----
+#### This tutorial is now full (room capacity is 50). If you no longer wish to attend, please remove yourself so others on the waitlist can. 
 
+Waitlist:
+1. Jaideep Bajwa
 ----
 
 ### Presenter Name: Kyle Kotowick
