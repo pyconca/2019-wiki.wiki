@@ -6,3 +6,5 @@ Lightning talks are taking place on Sunday November 17th starting at 9am. Anyone
 - Jeffrey McLarty, jeffrey.mclart@gmail.com, mid-range speaker, "PyEnvDiff - compare python projects"
 - Wei Lee, weilee.rx@gmail.com, novice speaker, "PyCon Taiwan 2020"
 - Max Humber, max[dot]humber[at]gmail[dot]com, Experienced, "gazpacho 🥫"
+- Saman A. Pour, samanamp[at]outlook[dot]com,
+Experienced Speaker, “Zero-Downtime infrastructure”.
