@@ -250,9 +250,9 @@ The ORM is a powerful and vital part of Django. It is simple and intuitive, but 
 ---
 
 
-### Presenter Name: Frédéric Harper
+### Presenter Name: Jamon Camisso
 
-### Date and Time Sunday November 17 @ noon
+### Date and Time Sunday November 17 @ 11:00am
 
 ### Description: Python & Kubernetes a match made in the cloud
 
@@ -260,7 +260,11 @@ In this workshop, you will learn how you can deploy and scale Python application
 
 
 ### Software requirements:
-Bring your own computer and create a free account on DigitalOcean (use <a href='https://do.co/fred'>this link</a> for a 50$ credit for new accounts)"
+Bring your own computer and create a free account on DigitalOcean (use <a href='https://do.co/fred'>this link</a> for a 50$ credit for new accounts). Or sign up using <a href='https://do.co/jamon'>do.co/jamon</a> for free access to a team account for the workshop (no payment details required).
+
+1. Docker to build and run application images. <a href='https://docs.docker.com/install/'>Installation instructions here</a>.
+
+2. kubectl to interact with a Kubernetes cluster directly from your computer. <a href='https://kubernetes.io/docs/tasks/tools/install-kubectl/'>Installation instructions here</a>.
 
 
 ### Add your name here:
