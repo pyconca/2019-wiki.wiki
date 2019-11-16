@@ -226,8 +226,7 @@ The ORM is a powerful and vital part of Django. It is simple and intuitive, but 
 8. Paras Bhatia
 1. Vincent Poirier
 10. Gurpreet Dhillon
-11. Rohit Garg
-12. jean-Michel Plourde
+11. Rohit 
 13. Robert Mix
 14. Maia Haltiner
 15. Hughie Coles
