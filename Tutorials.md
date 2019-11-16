@@ -305,6 +305,7 @@ Waitlist:
 1. Jaideep Bajwa
 2. Mahammad Ismayilzada
 3. Andy Yang
+4. Shohei Kato
 ----
 
 ### Presenter Name: Kyle Kotowick
@@ -358,5 +359,6 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 36. Jason Klimock
 40. Jaideep Bajwa
 41. Andy Yang
+42. Shohei Kato
 ----
 
