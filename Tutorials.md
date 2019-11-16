@@ -181,6 +181,8 @@ Waitlist:
 6. Alexander Jurcau
 7. Dillon Aykac
 8. Mahammad Ismayilzada
+9. Stan Stepniewski
+10. Corey Maher
 ----
 
 ----
