@@ -105,6 +105,7 @@ Waitlist:
 10. Andy Yang
 11. Daniel Adam Cebula
 12. Tony Feng
+13. Ravi Kalia
 ----
 
 ----
@@ -187,6 +188,7 @@ Waitlist:
 10. Corey Maher
 11. Michael Landry
 12. Thomas Van Zuiden
+13. Ravi Kalia
 ----
 
 ----
@@ -238,6 +240,7 @@ The ORM is a powerful and vital part of Django. It is simple and intuitive, but 
 29. David Lieu
 30. Sunmin Kim
 31. Niall Byrne
+32. Ravi Kalia
 ---
 
 ---
@@ -316,6 +319,7 @@ Waitlist:
 4. Shohei Kato
 5. Jared Hildebrandt 
 6. Michael Landry
+7. Ravi Kalia
 ----
 
 ### Presenter Name: Kyle Kotowick
@@ -374,5 +378,6 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 44. Corey Maher
 45. Seonaid Lee
 46. Robert Keyes 
+47. Ravi Kalia
 ----
 
