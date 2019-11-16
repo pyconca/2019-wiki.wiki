@@ -106,6 +106,7 @@ Waitlist:
 11. Daniel Adam Cebula
 12. Tony Feng
 13. Ravi Kalia
+14. Jordan Lund
 ----
 
 ----
