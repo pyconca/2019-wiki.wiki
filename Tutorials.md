@@ -190,6 +190,7 @@ Waitlist:
 11. Michael Landry
 12. Thomas Van Zuiden
 13. Ravi Kalia
+14. Jordan Lund
 ----
 
 ----
@@ -321,6 +322,7 @@ Waitlist:
 5. Jared Hildebrandt 
 6. Michael Landry
 7. Ravi Kalia
+8. Jordan Lund
 ----
 
 ### Presenter Name: Kyle Kotowick
