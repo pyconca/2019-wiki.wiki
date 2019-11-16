@@ -193,6 +193,7 @@ Waitlist:
 13. Jordan Lund
 14. Julien Beaulieu
 15. Christopher McTague
+16. Mark Fingerhuth
 ----
 
 ----
