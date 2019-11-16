@@ -192,12 +192,14 @@ Waitlist:
 
 ### Description: Query better with Django ORM
 
-Django ORM is extremely powerful and is a vital part of the framework. Being simple and intuitive to use, often some of its advanced features remain unutilized, leading to inefficiencies. In this cookbook style tutorial, a selection of nontrivial query use cases will be addressed, each of which will introduce an ORM feature or two. Notable ones covered will be advanced querying techniques, database functions, performance optimization, and legacy databases. In this interactive session, participants would be encouraged to share knowledge or ask questions based on their real-life challenges related to the topic at hand. The session will end with a discussion on ORM features recently introduced in Django as well as upcoming ones.
-
+The ORM is a powerful and vital part of Django. It is simple and intuitive, but often some of the features are under utilized, leading to inefficiencies. In this cookbook style session, a selection of nontrivial query use cases will be presented, each introducing an ORM feature. Features covered are- advanced querying techniques, database functions, and performance optimization. It will be an interactive session and participants are encouraged to share knowledge and ask questions based on real-life experiences. The tutorial will end with a discussion on recent and upcoming ORM features.
 
 
 ### Software requirements:
 
+- Python 3.5+
+- Django 2.2+
+- Postgresql 9+
 
 ### Add your name here:
 
