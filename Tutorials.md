@@ -323,6 +323,7 @@ Waitlist:
 6. Michael Landry
 7. Ravi Kalia
 8. Jordan Lund
+9. Christopher McTague 
 ----
 
 ### Presenter Name: Kyle Kotowick
