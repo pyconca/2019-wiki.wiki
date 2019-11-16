@@ -177,6 +177,7 @@ Waitlist:
 4. Xavier Mercure-Gagnon
 5. Imran Ariffin
 6. Alexander Jurcau
+7. Dillon Aykac
 ----
 
 ----
