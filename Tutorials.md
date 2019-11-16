@@ -310,6 +310,7 @@ Waitlist:
 2. Mahammad Ismayilzada
 3. Andy Yang
 4. Shohei Kato
+5. Jared Hildebrandt 
 ----
 
 ### Presenter Name: Kyle Kotowick
