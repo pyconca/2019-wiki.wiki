@@ -250,6 +250,7 @@ The ORM is a powerful and vital part of Django. It is simple and intuitive, but 
 32. Ravi Kalia
 33. Mirko Vucicevich
 34. Kelly Bell
+35. Kelvin Chan
 ---
 
 ---
