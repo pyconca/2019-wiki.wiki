@@ -154,44 +154,43 @@ In this workshop we will go hands on with container workflows for Python develop
 30. Daniel Jordán
 31. Joao MC Teixeira
 32. Santiago Mendoza
-33. Ann Cascarano 
-34. Alan J Castonguay
-35. Gabriel Campanella
-36. Anatoli Chiciuc
-37. Abe Chan
-38. Inderpreet S. Baweja
-39. Mabrouk Ouchen
-40. Amine Hedroug
-41. Razaik Boparai
-42. Ronald Lira
-43. Ji Chen
-44. Sanoar Khan
-45. Howard Schneider
-46. Razvan Peteanu
-47. Daniel Adam Cebula
-48. Zhaolong Zhu
-49. Brandon Wells
-50. David Lieu
+33. Alan J Castonguay
+34. Gabriel Campanella
+35. Anatoli Chiciuc
+36. Abe Chan
+37. Inderpreet S. Baweja
+38. Mabrouk Ouchen
+39. Amine Hedroug
+40. Razaik Boparai
+41. Ronald Lira
+42. Ji Chen
+43. Sanoar Khan
+44. Howard Schneider
+45. Razvan Peteanu
+46. Daniel Adam Cebula
+47. Zhaolong Zhu
+48. Brandon Wells
+49. David Lieu
+50. Julius D'Silva
 ----
 
 #### This tutorial is now full (room capacity is 50). If you no longer wish to attend, please remove yourself so others on the waitlist can. 
 
 Waitlist:
-1. Julius D'Silva
-2. Nauman Rana
-3. Jason Klimock
-4. Xavier Mercure-Gagnon
-5. Imran Ariffin
-6. Alexander Jurcau
-7. Dillon Aykac
-8. Mahammad Ismayilzada
-9. Stan Stepniewski
-10. Corey Maher
-11. Michael Landry
-12. Thomas Van Zuiden
-13. Ravi Kalia
-14. Jordan Lund
-15. Julien Beaulieu
+1. Nauman Rana
+2. Jason Klimock
+3. Xavier Mercure-Gagnon
+4. Imran Ariffin
+5. Alexander Jurcau
+6. Dillon Aykac
+7. Mahammad Ismayilzada
+8. Stan Stepniewski
+9. Corey Maher
+10. Michael Landry
+11. Thomas Van Zuiden
+12. Ravi Kalia
+13. Jordan Lund
+14. Julien Beaulieu
 ----
 
 ----
