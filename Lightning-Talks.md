@@ -4,3 +4,4 @@ Lightning talks are taking place on Sunday November 17th starting at 9am. Anyone
 - Daniel Jordán, danjordan7@gmail.com, experienced speaker, "Mapping the Collatz Conjecture"
 - Ravi Kalia ravkalia@gmail.com, experienced speaker, "Talk to your Database: AlexNet moment for NLP to SQL"
 - Jeffrey McLarty, jeffrey.mclart@gmail.com, mid-range speaker, "PyEnvDiff - compare python projects"
+- Wei Lee, weilee.rx@gmail.com, novice speaker, "PyCon Taiwan 2020"
