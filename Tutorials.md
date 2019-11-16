@@ -191,6 +191,7 @@ Waitlist:
 12. Thomas Van Zuiden
 13. Ravi Kalia
 14. Jordan Lund
+15. Julien Beaulieu
 ----
 
 ----
