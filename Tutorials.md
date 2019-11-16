@@ -360,5 +360,7 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 40. Jaideep Bajwa
 41. Andy Yang
 42. Shohei Kato
+43. Stan Stepniewski
+44. Corey Maher
 ----
 
