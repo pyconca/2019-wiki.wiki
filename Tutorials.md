@@ -186,6 +186,7 @@ Waitlist:
 9. Stan Stepniewski
 10. Corey Maher
 11. Michael Landry
+12. Thomas Van Zuiden
 ----
 
 ----
