@@ -61,6 +61,7 @@ Iodide & Pyodide bring the python scientific computing to the web browser
 
 * [Pratik Sanghvi](mailto:pratiksanghvi.2016@gmail.com)
 * [Imran Ariffin](mailto:ariffin.imran@gmail.com)
+* [Ravi Kalia](mailto:ravkalia@gmail.com)
 
 ### Commitizen
 
@@ -75,6 +76,7 @@ We're working on generating changelog from commits and an easier customization m
 
 Add your name below or connect with the contact above to contribute to Commitizen
 * [Wei Lee](mailto:weilee.rx@gmail.com)
+* [Ravi Kalia](mailto:ravkalia@gmail.com)
 
 
 ## Template
