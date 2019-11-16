@@ -102,6 +102,7 @@ Waitlist:
 7. Jaideep Bajwa
 8. Kang Ming Tay
 9. Mahammad Ismayilzada
+10. Andy Yang
 ----
 
 ----
@@ -304,6 +305,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 Waitlist:
 1. Jaideep Bajwa
 2. Mahammad Ismayilzada
+3. Andy Yang
 ----
 
 ### Presenter Name: Kyle Kotowick
