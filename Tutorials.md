@@ -101,6 +101,7 @@ Waitlist:
 6. Gabriele Marras
 7. Jaideep Bajwa
 8. Kang Ming Tay
+9. Mahammad Ismayilzada
 ----
 
 ----
@@ -179,6 +180,7 @@ Waitlist:
 5. Imran Ariffin
 6. Alexander Jurcau
 7. Dillon Aykac
+8. Mahammad Ismayilzada
 ----
 
 ----
@@ -301,6 +303,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 
 Waitlist:
 1. Jaideep Bajwa
+2. Mahammad Ismayilzada
 ----
 
 ### Presenter Name: Kyle Kotowick
