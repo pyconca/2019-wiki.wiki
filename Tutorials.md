@@ -191,6 +191,7 @@ Waitlist:
 12. Ravi Kalia
 13. Jordan Lund
 14. Julien Beaulieu
+15. Christopher McTague
 ----
 
 ----
