@@ -100,6 +100,7 @@ Waitlist:
 5. Qinglei Zhang
 6. Gabriele Marras
 7. Jaideep Bajwa
+8. Kang Ming Tay
 ----
 
 ----
