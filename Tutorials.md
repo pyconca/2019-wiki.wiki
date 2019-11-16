@@ -185,6 +185,7 @@ Waitlist:
 8. Mahammad Ismayilzada
 9. Stan Stepniewski
 10. Corey Maher
+11. Michael Landry
 ----
 
 ----
@@ -313,6 +314,7 @@ Waitlist:
 3. Andy Yang
 4. Shohei Kato
 5. Jared Hildebrandt 
+6. Michael Landry
 ----
 
 ### Presenter Name: Kyle Kotowick
