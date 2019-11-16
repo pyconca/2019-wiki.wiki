@@ -392,5 +392,8 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 47. Ravi Kalia
 48. Renee Chan
 49. Xiaojun Su
+50. Kevin Zhang
+51. Jing Guo
+52. Veronica Wu
 ----
 
