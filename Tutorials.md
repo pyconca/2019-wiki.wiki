@@ -204,7 +204,7 @@ Waitlist:
 
 The ORM is a powerful and vital part of Django. It is simple and intuitive, but often some of the features are under utilized, leading to inefficiencies. In this cookbook style session, a selection of nontrivial query use cases will be presented, each introducing an ORM feature. Features covered are- advanced querying techniques, database functions, and performance optimization. It will be an interactive session and participants are encouraged to share knowledge and ask questions based on real-life experiences. The tutorial will end with a discussion on recent and upcoming ORM features.
 
-[Live Presentation Link](https://slides.com/mafinarkhan/query-better-with-django-orm/live)
+[Live Presentation Link](https://slides.com/mafinarkhan/query-better-with-django-orm/live) | 
 [Github Repository](https://github.com/code-shoily/orm_snippets)
 
 
