@@ -167,12 +167,11 @@ In this workshop we will go hands on with container workflows for Python develop
 42. Ji Chen
 43. Sanoar Khan
 44. Howard Schneider
-45. Razvan Peteanu
-46. Daniel Adam Cebula
-47. Zhaolong Zhu
-48. Brandon Wells
-49. David Lieu
-50. Julius D'Silva
+45. Daniel Adam Cebula
+46. Zhaolong Zhu
+47. Brandon Wells
+48. David Lieu
+49. Julius D'Silva
 ----
 
 #### This tutorial is now full (room capacity is 50). If you no longer wish to attend, please remove yourself so others on the waitlist can. 
