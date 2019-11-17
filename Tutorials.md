@@ -311,19 +311,18 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 35. Harsh Patel
 36. Saisivaramaprasad Rayabharapu
 37. Sunmin Kim
-38. Julius D'Silva
-39. Jeremy Stairs
-40. Kerem Balci
-41. Gurinder Ghotra
-42. Susan Shu Chang
-43. Jean-Francois Labonte
-44. Nauman Rana
-45. Rachel Wang
-46. Jason Klimock
-47. Vrishti Dutta
-48. Xavier Mercure-Gagnon
-49. Jérémy Laurent
-50. Imran Ariffin
+38. Jeremy Stairs
+39. Kerem Balci
+40. Gurinder Ghotra
+41. Susan Shu Chang
+42. Jean-Francois Labonte
+43. Nauman Rana
+44. Rachel Wang
+45. Jason Klimock
+46. Vrishti Dutta
+47. Xavier Mercure-Gagnon
+48. Jérémy Laurent
+49. Imran Ariffin
 ----
 #### This tutorial is now full (room capacity is 50). If you no longer wish to attend, please remove yourself so others on the waitlist can. 
 
