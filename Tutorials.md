@@ -304,25 +304,24 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 28. Sanoar Khan
 29. Razvan Peteanu
 30. Michael Dennis
-31. Daniel Adam Cebula
-32. Brandon Wells
-33. Chaya Danzinger
-34. David Lieu
-35. Harsh Patel
-36. Saisivaramaprasad Rayabharapu
-37. Sunmin Kim
-38. Jeremy Stairs
-39. Kerem Balci
-40. Gurinder Ghotra
-41. Susan Shu Chang
-42. Jean-Francois Labonte
-43. Nauman Rana
-44. Rachel Wang
-45. Jason Klimock
-46. Vrishti Dutta
-47. Xavier Mercure-Gagnon
-48. Jérémy Laurent
-49. Imran Ariffin
+31. Brandon Wells
+32. Chaya Danzinger
+33. David Lieu
+34. Harsh Patel
+35. Saisivaramaprasad Rayabharapu
+36. Sunmin Kim
+37. Jeremy Stairs
+38. Kerem Balci
+39. Gurinder Ghotra
+40. Susan Shu Chang
+41. Jean-Francois Labonte
+42. Nauman Rana
+43. Rachel Wang
+44. Jason Klimock
+45. Vrishti Dutta
+46. Xavier Mercure-Gagnon
+47. Jérémy Laurent
+48. Imran Ariffin
 ----
 #### This tutorial is now full (room capacity is 50). If you no longer wish to attend, please remove yourself so others on the waitlist can. 
 
