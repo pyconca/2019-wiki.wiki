@@ -303,7 +303,6 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 27. Pierre Paul Lefebvre
 28. Sanoar Khan
 29. Razvan Peteanu
-30. Michael Dennis
 31. Brandon Wells
 32. Chaya Danzinger
 33. David Lieu
