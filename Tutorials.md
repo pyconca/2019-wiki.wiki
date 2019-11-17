@@ -314,7 +314,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 40. Susan Shu Chang
 41. Jean-Francois Labonte
 42. Nauman Rana
-43. Rachel Wang
+
 44. Jason Klimock
 45. Vrishti Dutta
 46. Xavier Mercure-Gagnon
