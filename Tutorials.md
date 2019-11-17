@@ -337,6 +337,7 @@ Waitlist:
 10. Xiaojun Su
 11. Nikita Dua
 12. Andy Birla
+13. Zhaolong Zhuu
 ----
 
 ### Presenter Name: Kyle Kotowick
