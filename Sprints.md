@@ -63,6 +63,7 @@ Iodide & Pyodide bring the python scientific computing to the web browser
 * [Pratik Sanghvi](mailto:pratiksanghvi.2016@gmail.com)
 * [Imran Ariffin](mailto:ariffin.imran@gmail.com)
 * [Jared Hildebrandt](mailto:jared.h@gmail.com)
+* [Daniel Jordán](mailto:danjordan7@gmail.com)
 
 ### Commitizen
 
