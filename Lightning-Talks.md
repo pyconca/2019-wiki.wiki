@@ -12,3 +12,4 @@ Experienced Speaker, “Zero-Downtime Infrastructure”.
 - Jarek Piórkowski, jarek[at]piorkowski[dot].ca, mid-range speaker, "Getting open geo data from OpenStreetMap into Python" (kind of a last minute thing - don't mind being bumped)
 - Sakeena Panju, sapanju313@gmail.com, Novice, "Processing medical records - how to deal with messy data"
 - Aisha Bello, aishabello2050 [at]gmail[dot]com, Experienced, "Why your next Pycon should be in Africa"
+- Anuj Menta, menta@nyu.edu, Experienced, 'Learning English with Python and The Big Bang Theory(TV)"
