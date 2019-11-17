@@ -316,7 +316,7 @@ Bring your own computer and create a free account on DigitalOcean (use <a href='
 42. Nauman Rana
 
 44. Jason Klimock
-45. Vrishti Dutta
+
 46. Xavier Mercure-Gagnon
 47. Jérémy Laurent
 48. Imran Ariffin
