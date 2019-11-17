@@ -10,3 +10,4 @@ Lightning talks are taking place on Sunday November 17th starting at 9am. Anyone
 Experienced Speaker, “Zero-Downtime Infrastructure”.
 - Alan J Castonguay, alanjcastonguay@gmail.com, Novice Speaker, "GitOps - Operations by Pull Request"
 - Jarek Piórkowski, jarek[at]piorkowski[dot].ca, mid-range speaker, "Getting open geo data from OpenStreetMap into Python" (kind of a last minute thing - don't mind being bumped)
+- Sakeena Panju, sapanju313@gmail.com, Novice, "Processing medical records - how to deal with messy data"
