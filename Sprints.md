@@ -80,7 +80,7 @@ Add your name below or connect with the contact above to contribute to Commitize
 * [Jared Hildebrandt](mailto:jared.h@gmail.com)
 
 
-```
+
 ### Semantic Parsing: From Natural Language to SQL
 
 * Project Link: <https://github.com/project-delphi/semantic-parsing-to-sql>
@@ -94,7 +94,6 @@ Add your name below or connect with the contact above to contribute to {Awesome 
 * [Ravi Kalia](mailto:ravkalia@gmail.com)
 
 
-```
 
 ## Template
 
