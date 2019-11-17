@@ -62,7 +62,6 @@ Iodide & Pyodide bring the python scientific computing to the web browser
 
 * [Pratik Sanghvi](mailto:pratiksanghvi.2016@gmail.com)
 * [Imran Ariffin](mailto:ariffin.imran@gmail.com)
-* [Ravi Kalia](mailto:ravkalia@gmail.com)
 
 ### Commitizen
 
@@ -80,6 +79,22 @@ Add your name below or connect with the contact above to contribute to Commitize
 * [Ravi Kalia](mailto:ravkalia@gmail.com)
 * [Jared Hildebrandt](mailto:jared.h@gmail.com)
 
+
+```
+### Semantic Parsing: From Natural Language to SQL
+
+* Project Link: <https://github.com/project-delphi/semantic-parsing-to-sql>
+* Main Contact: [Sprinter Lead](mailto:ravkalia@gmail.com)
+* Sprint tasks / issues list:  https://github.com/project-delphi/semantic-parsing-to-sql/issues
+
+#### Semantic Parsing: From Natural Language to SQL Sprinters
+
+Add your name below or connect with the contact above to contribute to {Awesome Project}
+
+* [Ravi Kalia](mailto:ravkalia@gmail.com)
+
+
+```
 
 ## Template
 
