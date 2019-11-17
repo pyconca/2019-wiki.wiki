@@ -387,24 +387,23 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 31. Daniel Adam Cebula
 32. Kim Estelo
 33. Swarnika Tiwari
-34. David Lieu
-35. Sunmin Kim
-36. Jason Klimock
-40. Jaideep Bajwa
-41. Andy Yang
-42. Shohei Kato
-43. Stan Stepniewski
-44. Corey Maher
-46. Robert Keyes 
-47. Ravi Kalia
-48. Renee Chan
-49. Xiaojun Su
-50. Kevin Zhang
-51. Jing Guo
-52. Veronica Wu
-53. Gabriele Marras
-54. Gurinder Ghotra
-55. Andy Birla
-56. Nikita Dua
+34. Sunmin Kim
+35. Jason Klimock
+39. Jaideep Bajwa
+40. Andy Yang
+41. Shohei Kato
+42. Stan Stepniewski
+43. Corey Maher
+45. Robert Keyes 
+46. Ravi Kalia
+47. Renee Chan
+48. Xiaojun Su
+49. Kevin Zhang
+50. Jing Guo
+51. Veronica Wu
+52. Gabriele Marras
+53. Gurinder Ghotra
+54. Andy Birla
+55. Nikita Dua
 ----
 
