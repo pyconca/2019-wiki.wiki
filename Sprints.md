@@ -91,7 +91,9 @@ Add your name below or connect with the contact above to contribute to Commitize
 
 #### Semantic Parsing: From Natural Language to SQL Sprinters
 
-Add your name below or connect with the contact above to contribute to {Awesome Project}
+Aim to create a clean tested Python package with APIs to backends against a few SOTA semantic parsers for NL2SQL.
+
+Add your name below or connect with the contact above to contribute to From Natural Language to SQL
 
 * [Ravi Kalia](mailto:ravkalia@gmail.com)
 
