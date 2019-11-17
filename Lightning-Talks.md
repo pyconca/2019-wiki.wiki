@@ -8,3 +8,4 @@ Lightning talks are taking place on Sunday November 17th starting at 9am. Anyone
 - Max Humber, max[dot]humber[at]gmail[dot]com, Experienced, "gazpacho 🥫"
 - Saman A. Pour, samanamp[at]outlook[dot]com,
 Experienced Speaker, “Zero-Downtime Infrastructure”.
+- Alan J Castonguay, alanjcastonguay@gmail.com, Novice Speaker, "GitOps - Operations by Pull Request"
