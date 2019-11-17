@@ -32,6 +32,7 @@ Add your name below or connect with the contact above to contribute to pylint.
 * [Gurinder Ghotra](mailto:gurinderdev@gmail.com)
 * [Joao MC Teixeira](mailto:joaomcteixeira@gmail.com)
 * [Maksym Shalenyi (enkidulan)](mailto:maksym.shalenyi@gmail.com)
+* [Shiva Bhusal (shivapbhusal)](mailto:civabhusal@gmail.com)
 
 ### **flask-restful-swagger**
 
