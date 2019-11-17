@@ -335,6 +335,7 @@ Waitlist:
 8. Jordan Lund
 9. Christopher McTague 
 10. Xiaojun Su
+11. Nikita Dua
 ----
 
 ### Presenter Name: Kyle Kotowick
