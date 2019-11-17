@@ -78,7 +78,6 @@ We're working on generating changelog from commits and an easier customization m
 Add your name below or connect with the contact above to contribute to Commitizen
 * [Wei Lee](mailto:weilee.rx@gmail.com)
 * [Ravi Kalia](mailto:ravkalia@gmail.com)
-* [Jared Hildebrandt](mailto:jared.h@gmail.com)
 
 
 
