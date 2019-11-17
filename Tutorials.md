@@ -336,6 +336,7 @@ Waitlist:
 9. Christopher McTague 
 10. Xiaojun Su
 11. Nikita Dua
+12. Andy Birla
 ----
 
 ### Presenter Name: Kyle Kotowick
@@ -402,5 +403,6 @@ While Python is an extremely versatile language, it isn't exactly known for its 
 52. Veronica Wu
 53. Gabriele Marras
 54. Gurinder Ghotra
+55. Andy Birla
 ----
 
