@@ -38,6 +38,7 @@ Add your name below or connect with the contact above to contribute to pylint.
 * [Maksym Shalenyi (enkidulan)](mailto:maksym.shalenyi@gmail.com)
 * [Shiva Bhusal (shivapbhusal)](mailto:civabhusal@gmail.com)
 * [Valery Calderon (valerybriz)](mailto:valerybriz@gmail.com)
+* [Pek Chhan (syutbai)](mailto:syutbai@gmail.com)
 
 ### **flask-restful-swagger**
 
