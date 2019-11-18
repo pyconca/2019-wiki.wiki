@@ -87,6 +87,7 @@ Add your name below or connect with the contact above to contribute to Commitize
 * [Wei Lee](mailto:weilee.rx@gmail.com)
 * [Ravi Kalia](mailto:ravkalia@gmail.com)
 * [Robert Lin](https://github.com/modlin)
+* [Daniel Vergara](mailto:daniel.omar.vergara@gmail.com)
 
 
 ### Semantic Parsing: From Natural Language to SQL
