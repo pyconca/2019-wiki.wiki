@@ -71,6 +71,7 @@ Iodide & Pyodide bring the python scientific computing to the web browser
 * [Daniel Jordán](mailto:danjordan7@gmail.com)
 * [Zhaolong Zhu](mailto:zhuzhaolong0@gmail.com)
 * [Ravi Kalia](mailto:ravkalia@gmail.com)
+* [Ji Chen](mailto:jaykchen@gmail.com)
 
 ### Commitizen
 
