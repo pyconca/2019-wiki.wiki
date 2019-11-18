@@ -116,7 +116,7 @@ Add your name below or connect with the contact above to contribute to From Natu
 * Project Link: https://github.com/Gurinderdev/GG_Clean
 * Main Contact: [Gurinder](gurinderdev@gmail.com)
 * Sprint tasks / issues list:  https://github.com/Gurinderdev/GG_Clean/blob/master/high_level
-
+* Paras Bhatia
 ## Template
 
 ```
