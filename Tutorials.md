@@ -196,7 +196,7 @@ Waitlist:
 ----
 
 ----
-### Presenter Name: Mafinar Khan
+### Presenter Name: Mafinar Khan (@mafinar)
 
 ### Date and Time: Saturday November 16 4:00 - 4:55 PM
 
