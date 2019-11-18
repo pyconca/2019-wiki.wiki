@@ -112,11 +112,12 @@ Add your name below or connect with the contact above to contribute to From Natu
 ## Template
 
 ```
-### {Awesome Project}
+GG_Clean - unsupervised data cleaning 
 
-* Project Link: <https://github.com/my/awesome-project>
-* Main Contact: [Sprinter Lead](mailto:sprinterlead@mailinator.com)
-* Sprint tasks / issues list:  https://github.com/my/awesome-project/issues
+* Project Link: https://github.com/Gurinderdev/GG_Clean
+* Main Contact: [Gurinder](gurinderdev@gmail.com)
+* Sprint tasks / issues list:  https://github.com/Gurinderdev/GG_Clean/blob/master/high_level
+
 
 #### {Awesome Project} Sprinters
 
