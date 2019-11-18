@@ -16,6 +16,11 @@ Project maintainers (or even any existing project-contributor) add projects belo
 
 Show up at 9 AM on Nov 18th to the Mozilla Office (366 Adelaide St W Suite 500).  Brownie points for adding your name to a specific project.  Find the people and project you're keen to help.  Introduce yourself.  Look at the relevant links and issues.
 
+
+## Slack
+
+https://communityinviter.com/apps/pycon-sprints/join -> https://pycon-sprints.slack.com
+
 ## Project List
 
 ### pylint
