@@ -96,8 +96,8 @@ Aim to create a clean tested Python package with APIs to backends against a few 
 Add your name below or connect with the contact above to contribute to From Natural Language to SQL
 
 * [Ravi Kalia](mailto:ravkalia@gmail.com)
-
 * [Pratik Sanghvi](mailto:pratiksanghvi.2016@gmail.com)
+* [Santiago Mendoza](mailto:smendozarivera@gmail.com)
 
 
 
