@@ -107,6 +107,7 @@ Add your name below or connect with the contact above to contribute to From Natu
 * [Pratik Sanghvi](mailto:pratiksanghvi.2016@gmail.com)
 * [Santiago Mendoza](mailto:smendozarivera@gmail.com)
 * [Anatoli Chiciuc](mailto:achiciuc@gmail.com)
+* [Sabeur Lafi](mailto:lafi.saber@gmail.com)
 
 
 
