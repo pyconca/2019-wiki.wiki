@@ -265,6 +265,8 @@ The ORM is a powerful and vital part of Django. It is simple and intuitive, but 
 
 In this workshop, you will learn how you can deploy and scale Python applications using Kubernetes. You will quickly be introduced to the benefits of this container-orchestration system and be offered some guidelines to help you decide if it’s a tool for you. Once your machine is configured using the CLI, the remainder of the tutorial will be about deploying a Python web application in the cloud within a Kubernetes cluster.
 
+Presentation is available here: https://docs.google.com/presentation/d/1EhVVr3EvblJ5cGjkrY7st_rWMa5x0S1eU1HF-3nUXrc
+And code is available here: https://github.com/jamonation/pycon.ca
 
 ### Software requirements:
 Bring your own computer and create a free account on DigitalOcean (use <a href='https://do.co/fred'>this link</a> for a 50$ credit for new accounts). Or sign up using <a href='https://do.co/jamon'>do.co/jamon</a> for free access to a team account for the workshop (no payment details required).
