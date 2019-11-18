@@ -50,6 +50,8 @@ Add your name below or connect with the contact above to contribute to pylint.
 Add your name below:  
 (This is a really simple swagger parser. Very low barrier to entry for contributors, mostly just writing some unit tests for a project that badly needs a bit of attention.)
 
+
+* [Sabeur Lafi](mailto:lafi.saber@gmail.com)
 * Your name here
 
 ### Iodide & Pyodide
@@ -107,7 +109,6 @@ Add your name below or connect with the contact above to contribute to From Natu
 * [Pratik Sanghvi](mailto:pratiksanghvi.2016@gmail.com)
 * [Santiago Mendoza](mailto:smendozarivera@gmail.com)
 * [Anatoli Chiciuc](mailto:achiciuc@gmail.com)
-* [Sabeur Lafi](mailto:lafi.saber@gmail.com)
 
 
 
