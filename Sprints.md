@@ -97,6 +97,8 @@ Add your name below or connect with the contact above to contribute to From Natu
 
 * [Ravi Kalia](mailto:ravkalia@gmail.com)
 
+* [Pratik Sanghvi](mailto:pratiksanghvi.2016@gmail.com)
+
 
 
 ## Template
